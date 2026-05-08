@@ -1,0 +1,11 @@
+{
+  "origins": [
+    "https://rickyduran-zh.github.io",
+    "https://RickyDuran-zh.github.io",
+    "http://localhost:4000"
+  ],
+  "originsRegex": [
+    "http://localhost:[0-9]+"
+  ],
+  "defaultCommentOrder": "newest"
+}
